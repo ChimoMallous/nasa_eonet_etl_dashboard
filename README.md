@@ -36,7 +36,9 @@ Built as a foundation project to develop real data engineering skills using a re
 nasa-eonet-etl-dashboard/
 ├── .streamlit/
 │   └── config.toml
-├── etl.py      # ETL logic (extract, transform, load)
+├── assets/
+│   └── nasa_eonet_dashboard.png
+├── etl.py           # ETL logic (extract, transform, load)
 ├── app.py           # Streamlit dashboard
 └── requirements.txt
 ```
