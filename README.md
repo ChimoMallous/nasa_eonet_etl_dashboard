@@ -1,6 +1,9 @@
-# NASA EONET Natural Events Pipeline
+# NASA EONET Natural Events ETL Dashboard
 
-A lightweight ETL pipeline that extracts live natural disaster data from NASA's EONET API, processes it, and visualizes active global events on an interactive world map.
+![Dashboard Screenshot](assets/nasa_eonet_dashboard.png)
+
+## Overview
+A lightweight ETL dashboard that extracts live natural disaster data from NASA's EONET API, processes it, and visualizes active global events on an interactive world map.
 
 Built as a foundation project to develop real data engineering skills using a real-world NASA data source.
 
@@ -29,28 +32,28 @@ Built as a foundation project to develop real data engineering skills using a re
 
 ## Project Structure
 
-\```
+```
 nasa-eonet-etl-dashboard/
 ├── .streamlit/
 │   └── config.toml
 ├── etl.py      # ETL logic (extract, transform, load)
 ├── app.py           # Streamlit dashboard
 └── requirements.txt
-\```
+```
 
 ---
 
 ## Getting Started
 
 **Install dependencies:**
-\```bash
+```bash
 pip install -r requirements.txt
-\```
+```
 
 **Run the dashboard:**
-\```bash
+```bash
 streamlit run app.py
-\```
+```
 
 No API key is needed — EONET is fully public.
 

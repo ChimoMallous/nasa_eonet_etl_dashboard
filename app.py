@@ -4,8 +4,8 @@ import pydeck as pdk
 from etl import extract, transform, load_data
 
 # Streamlit App Configuration
-st.set_page_config(page_title="NASA EONET Pipeline", layout="wide")
-st.title("NASA EONET Pipeline")
+st.set_page_config(page_title="NASA EONET ETL Dashboard", layout="wide")
+st.title("NASA EONET ETL Dashboard")
 
 # ETL Process
 data = extract()
